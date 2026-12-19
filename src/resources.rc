@@ -1,0 +1,2 @@
+// The sample pack is embedded so the app stays a single file.
+PIANOPACK RCDATA "../assets/piano.pack"
